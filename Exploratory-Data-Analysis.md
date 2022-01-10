@@ -22,11 +22,6 @@ sns.heatmap(df_correlation, mask=mask, cmap=cmap, vmax=1, center=0,
 
 
 
-    <AxesSubplot:>
-
-
-
-
     
 ![png](https://github.com/ricardo8aib/ICFES-risk-factors/blob/main/images/heatmap.png)
     
