@@ -178,11 +178,11 @@ display(lr_features_df.tail(12))
 The model can be explained using dot product as follows:  
 The dot product of the coefficients and the features plus an intercept generates a raw model output.
 
-![image-3.png](attachment:image-3.png)
+![png](https://github.com/ricardo8aib/ICFES-risk-factors/blob/main/images/formula-1.png)
 
 This raw model output is the natural logatithm of an event's odds (being a student at risk in this case). Therefore the ecuation can be expressed like this:
 
-![image-4.png](attachment:image-4.png)
+![png](https://github.com/ricardo8aib/ICFES-risk-factors/blob/main/images/formula-2.png)
 
 If _βo+β1*x1+⋯+βk*xk_ = 1 then, the probability of being at risk is 0.5.  
 If _βo+β1*x1+⋯+βk*xk_ > 0 then, the probability of being at risk is higher than 0.5.  
