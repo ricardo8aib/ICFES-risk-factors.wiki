@@ -8,5 +8,5 @@
 * [Exploratory Data Analysis](Exploratory-Data-Analysis)
 
 ### ML models
-* [Data Cleaning](Overview)
-* [Exploratory Data Analysis](Overview)
+* [Creating and evaluating models](Creating-and-evaluating-the-models)
+* [Conclusions about the models](Overview)
