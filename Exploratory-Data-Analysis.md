@@ -28,7 +28,7 @@ sns.heatmap(df_correlation, mask=mask, cmap=cmap, vmax=1, center=0,
 
 
     
-![png](output_24_1.png)
+![png](https://github.com/ricardo8aib/ICFES-risk-factors/blob/main/images/heatmap.png)
     
 
 
