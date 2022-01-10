@@ -1,4 +1,4 @@
-### Exploratory Data Analysis
+### Correlation analysis
 
 The following is a correlation matrix to explore the relationship between the scores in each of the sections of the test:
 
