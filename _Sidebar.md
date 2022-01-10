@@ -4,7 +4,7 @@
 * [Overview](Overview)
 
 ### Data profiling
-* [Data Cleaning](Data-exploration-and-handling-missing-data)
+* [Data Cleaning](Data-Cleaning)
 * [Exploratory Data Analysis](Overview)
 
 ### ML models
