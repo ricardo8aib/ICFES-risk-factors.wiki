@@ -191,4 +191,4 @@ If _βo+β1*x1+⋯+βk*xk_ < 0 then, the probability of being at risk is lower t
 Considering all probabilities higher than 0.5 as "student at risk", it can be concluded the following about the raw model output:
 
 - For a positive raw model output predict "At risk"
-- For a negative rwo model output predict "Not at risk"
+- For a negative raw model output predict "Not at risk"
