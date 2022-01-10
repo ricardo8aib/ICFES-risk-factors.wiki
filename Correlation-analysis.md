@@ -49,7 +49,7 @@ plt.show()
 
 
     
-![png](output_27_0.png)
+![png](https://github.com/ricardo8aib/ICFES-risk-factors/blob/main/images/box-plot-1.png)
     
 
 
@@ -65,7 +65,7 @@ plt.show()
 
 
     
-![png](output_29_0.png)
+![png](https://github.com/ricardo8aib/ICFES-risk-factors/blob/main/images/bar-plot-1.png)
     
 
 
@@ -86,7 +86,7 @@ plt.show()
 
 
     
-![png](output_31_0.png)
+![png](https://github.com/ricardo8aib/ICFES-risk-factors/blob/main/images/reg-plot-1.png)
     
 
 
@@ -102,7 +102,7 @@ plt.show()
 
 
     
-![png](output_33_0.png)
+![png](https://github.com/ricardo8aib/ICFES-risk-factors/blob/main/images/age-reg-plot.png)
     
 
 
@@ -128,7 +128,7 @@ for col, axis in zip(cols_to_plot, axs.flatten()):
 
 
     
-![png](output_35_0.png)
+![png](https://github.com/ricardo8aib/ICFES-risk-factors/blob/main/images/bar-plots.png)
     
 
 
@@ -153,7 +153,7 @@ plt.show()
 
 
     
-![png](output_37_0.png)
+![png](https://github.com/ricardo8aib/ICFES-risk-factors/blob/main/images/box-plots.png)
     
 
 
