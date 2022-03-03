@@ -293,8 +293,8 @@ data_lite["EDAD"].values[data_lite["EDAD"] < 13] = avg_ages
 print("New min age:", data_lite["EDAD"].min())
 ```
 
-    Max age: 72
-    Min age: 13
+    Max age: 100
+    Min age: 0
     
     AVG(age): 17
     
